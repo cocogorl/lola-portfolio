@@ -1,0 +1,143 @@
+body {
+    text-align: center;
+    font-family: VT323, sans-serif;
+    font-weight: 300;
+    background: #ffffff;
+    background-attachment: fixed;
+    display: flex;
+    justify-content: space-between;
+
+}
+
+.vt323-regular {
+  font-family: "VT323", monospace;
+  font-weight: 400;
+  font-style: normal;
+}
+
+
+nav {
+  background-color: #ffffff;
+  color: #3b3939;
+  padding: 20px 20px 20px 0px;
+  margin-left: 0px;
+  text-align: start;
+}
+
+nav a {
+
+    display: flex;
+    justify-content: left;
+    width: 60px;
+}
+
+nav ul {
+    list-style-type: none;
+    margin: 0px;
+    padding: 0px;
+    position: sticky;
+    height: 100%;
+    
+}
+
+nav ul li{
+    width: 150px;
+    float: top;
+    text-align: left;
+    font-size: 30px;
+    padding: 0;
+    margin-right: 20px;
+}
+
+nav ul li a {
+  color: rgb(35, 35, 35);
+  margin: 0 50px;
+  text-decoration: none;
+  padding: 15px 10 0 0px;
+  float: left;
+}
+
+nav ul li a:hover {
+  text-decoration: underline;
+  color: orangered;
+  font-size: 40px;
+  text-transform: uppercase;
+}
+
+header {
+  text-align: center;
+  padding: 20px;
+}
+
+#home {
+    font-size: larger;
+    text-align: center;
+    margin-top: 7px;
+    padding: 0px 140px 0px 0px
+}
+
+#about {
+    text-align: end;
+    line-height: 50%;
+    font-size: 16px;
+    padding: 0px;
+    margin-left: auto;
+    margin-right: auto;
+    white-space: nowrap;
+}
+
+p {
+    font-family: work
+    font-size: 14px;
+    font-weight: normal;
+
+}
+
+#about a {
+    color: #983ded;
+}
+
+#about a:hover{
+    color: orangered;
+    font-weight: bold;
+    font-size: 20px;
+    text-transform: uppercase;
+}
+
+#contact {
+    color: #292727;
+    text-align: end;
+    padding-left: 0%;
+    padding-right: 10%;
+    margin-top: 0;
+    font-size: 24px;
+    line-height: 50%;
+}
+
+#contact p {
+    color: #292727;
+    font-family: VT323, sans-serif;
+    font-size: 20px;
+}
+
+#contact a {
+    color: #292727;
+    font-family: Helvetica, sans-serif;
+    font-size: 18px;
+}
+
+#contact a:hover{
+    text-decoration: underline;
+    color: orangered;
+    font-weight: bold;
+    font-size: 20px;
+}
+
+header img {
+  text-align: left;
+  padding: 20px;
+  width: 200px;
+  border-radius: 50%;
+
+}
+
